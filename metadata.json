@@ -1,0 +1,6 @@
+{
+  "name": "VoltCast: AI Energy Forecaster",
+  "description": "An AI-powered energy consumption forecasting system using smart grid data and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
